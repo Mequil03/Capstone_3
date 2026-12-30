@@ -8,14 +8,18 @@ Capstone 3 showcases Power BI and Power BI Query.
 
 
 ## Tools Used
--Power BI
--Power Query
--DAX
--Git/Github
+- Power BI
+- Power Query
+- DAX
+- Git/Github
 
 ## Project Files
 
 ## Assigned Territory
+- South Region
+- FL
+- SC
+- TX
 
 ## Report Overview
 
