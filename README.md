@@ -14,12 +14,13 @@ Capstone 3 showcases Power BI and Power BI Query.
 - Git/Github
 
 ## Project Files
+https://yearuptemp-my.sharepoint.com/:u:/g/personal/mgriffin_my_yearupunited_org/IQAn3_L1x66FQItWJkenBMMAAcD0XQE0KgM8GZD6yOKnCWM?e=nMt6pg
 
 ## Assigned Territory
-- South Region
-- FL
-- SC
-- TX
+South Region:
+- Florida
+- South Carolina
+- Texas
 
 ## Report Overview
 
