@@ -35,5 +35,4 @@ South Region:
 - Harry Potter is our top selling book by Revenue ($4.37K)
 - Focus on increasing stocks in January and increasing product volume in Tech & Acc.
 ## 10 Minute Video Presentation
-
-## Final Delivery
+https://yearuptemp-my.sharepoint.com/:p:/g/personal/mgriffin_my_yearupunited_org/IQCFgq_Bo7peSJ0QHLASLI1RARB-zsyAo2-iK4YEeSAaL1U?e=NMc8oz
